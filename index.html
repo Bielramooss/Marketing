@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <title>Agência Social — Planos</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Condensed:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pagina-index">
+
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="./imagens/m.png" alt="Ramos Marketing" width="300"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- Home sempre visível -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <!-- Links dos planos -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="basico.html">Básico</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="intermediario.html">Intermediário</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pro.html">Pro</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-7">
+                    <h1>Planos mensais para movimentar o Instagram da sua loja</h1>
+                    <p class="lead">Conteúdo consistente, posts preparados e suporte — escolha o plano que cabe no seu
+                        dia a dia.</p>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                    <div class="card plan-card p-3">
+                        <img src="https://c7fc8402.delivery.rocketcdn.me/wp-content/uploads/2023/06/plano-de-marketing.png" alt="mockup" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PLANS -->
+    <main class="container py-5">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <article class="card plan-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Plano Básico</h5>
+                        <p class="card-text muted">R$ 500 / mês</p>
+                        <ul class="card-features">
+                            <li>Fotos tratadas</li>
+                            <li>Entrega em pastas</li>
+                            <li>Cliente posta</li>
+                        </ul>
+                        <div class="mt-auto d-grid gap-2">
+                            <a href="basico.html" class="btn btn-primary">Ver plano</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-4">
+                <article class="card plan-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Plano Intermediário</h5>
+                        <p class="card-text muted">R$ 1.000 / mês</p>
+                        <ul class="card-features">
+                            <li>Artes + textos</li>
+                            <li>Calendário mensal</li>
+                            <li>Stories simples</li>
+                        </ul>
+                        <div class="mt-auto d-grid gap-2">
+                            <a href="intermediario.html" class="btn btn-primary">Ver plano</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-4">
+                <article class="card plan-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Plano Pro</h5>
+                        <p class="card-text muted">R$ 1.500 / mês</p>
+                        <ul class="card-features">
+                            <li>Gestão completa</li>
+                            <li>Stories diários</li>
+                            <li>Relatórios</li>
+                        </ul>
+                        <div class="mt-auto d-grid gap-2">
+                            <a href="pro.html" class="btn btn-primary">Ver plano</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </main>
+
+
+    <!-- Footer -->
+   <footer class="footer-vinho text-center py-3 mt-auto">
+    <div class="footer-content">
+      <img src="./imagens/lampada.png" alt="Ícone" class="footer-icon">
+      <p>&copy; 2025 | Criado por Gabriel Ramos</p>
+    </div>
+  </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,150 @@
+/* ===========================================
+   CLEAN / TECH — Inter + Poppins
+   =========================================== */
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap');
+
+/* ROOT VARIABLES */
+:root {
+  --basic: #1D4ED8;
+  --intermediate: #F97316;
+  --pro: #B91C1C;
+  --text: #e5e7eb;
+  --bg: #0f0f10;
+  --round: 14px;
+}
+
+/* RESET */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--text); font-family:'Inter', sans-serif; }
+
+/* NAVBAR */
+.navbar-custom {
+  background:#212529 !important;
+  border-bottom:2px solid #1D4ED8 !important;
+  padding:20px 0;
+}
+
+
+.navbar-nav .nav-link {
+  color:#fff !important;
+  font-weight:600;
+  font-size:20px;
+  padding:12px 20px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #1D4ED8 !important;
+  transform: scale(1.05);
+}
+
+.navbar-nav .nav-link.active {
+  color: #1D4ED8 !important;
+}
+
+/* TITLES */
+h1,h2,h3,h4 {
+  font-family:'Poppins', sans-serif;
+  font-weight:700;
+  color:#fff;
+}
+
+/* HERO */
+.hero {
+  padding:60px 0;
+  background:#0a0a17;
+  border-bottom:3px solid var(--basic);
+}
+
+.hero h1 {
+  font-size:2.8rem;
+  color:var(--basic);
+}
+
+.hero .lead {
+  font-weight:600;
+  opacity:.9;
+}
+
+/* PLAN CARDS — TOTALMENTE COLORIDOS */
+.plan-card {
+  color:#000000;
+  padding:22px;
+  border-radius:var(--round);
+  border:none;
+  box-shadow:0 0 0 rgba(147, 27, 27, 0);
+  transition:transform .25s, box-shadow .25s;
+}
+
+/* CORES ESPECÍFICAS */
+.card-basic     { background:var(--basic); }
+.card-inter     { background:var(--intermediate); }
+.card-pro       { background:var(--pro); }
+
+.plan-card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 18px 40px rgb(11, 82, 234);
+}
+
+.plan-card h3 {
+  font-family:'Poppins', sans-serif;
+  margin-bottom:12px;
+}
+
+.card-features li {
+  color:#000000;
+  padding:.35rem 0;
+  font-size:1rem;
+}
+
+/* BUTTONS */
+.btn-yellow {
+  background:#fff;
+  color:#000;
+  padding:.55rem .9rem;
+  font-weight:700;
+  border-radius:8px;
+  transition:.2s;
+}
+
+.btn-yellow:hover {
+  transform:scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  flex-shrink: 0;
+  background-color: #111;
+  color: white;
+  text-align: center;
+  border-top: 2px solid #1D4ED8;
+  font-weight: 500;
+  letter-spacing: 1px;
+  flex: 1;
+  font-family: 'Roboto Condensed'
+}
+
+footer p {
+  margin: 0;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer-icon {
+  height: 35px;
+  width: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+  .navbar-nav .nav-link { font-size:1rem; padding:8px; }
+  .hero h1 { font-size:2rem; }
+}
